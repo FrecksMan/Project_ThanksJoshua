@@ -1,0 +1,38 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://btxsahcco4wgd"
+path.s3tc="res://.godot/imported/unimportant_GroundSand005_REFL_2K_jpg-GroundSand005_GLOSS_2K_jpg.png-2276a80edfeea58c683c877122878cc6.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "62de8a662e3b0005ec6c7a145158872f"
+}
+
+[deps]
+
+source_file="res://Data/GLB/unimportant_GroundSand005_REFL_2K_jpg-GroundSand005_GLOSS_2K_jpg.png"
+dest_files=["res://.godot/imported/unimportant_GroundSand005_REFL_2K_jpg-GroundSand005_GLOSS_2K_jpg.png-2276a80edfeea58c683c877122878cc6.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

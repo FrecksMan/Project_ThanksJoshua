@@ -1,0 +1,85 @@
+[gd_scene load_steps=13 format=4 uid="uid://cpqgcxm5wmtqk"]
+
+[ext_resource type="Script" uid="uid://8qh0luybfh2e" path="res://addons/dice_roller/dice/d6_dice/d6_dice.gd" id="1_g48gd"]
+[ext_resource type="PackedScene" uid="uid://x324c2lmewii" path="res://addons/dice_roller/dice/d6_dice/d6.glb" id="1_loe3q"]
+[ext_resource type="Texture2D" uid="uid://ch6otp30d2hoj" path="res://addons/dice_roller/dice/d6_dice/dice_texture.png" id="2_8nk5g"]
+[ext_resource type="Texture2D" uid="uid://do3xsddtldsbe" path="res://addons/dice_roller/dice/d6_dice/dice_normal_map.png" id="4_ss6sl"]
+[ext_resource type="Shader" uid="uid://bkrpnrfrn0beq" path="res://addons/dice_roller/dice/d6_dice/highlight_blur.gdshader" id="5_3sv3t"]
+[ext_resource type="Material" uid="uid://dnehix71d56pk" path="res://Data/Materials/green_dice.tres" id="6_jg4xs"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gfni6"]
+margin = 0.2
+size = Vector3(2, 2, 2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8jugr"]
+albedo_texture = ExtResource("2_8nk5g")
+normal_scale = -10.0
+normal_texture = ExtResource("4_ss6sl")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_3ephm"]
+render_priority = 0
+shader = ExtResource("5_3sv3t")
+shader_parameter/density = 200.0
+shader_parameter/frequency = 1.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_2exy7"]
+material = SubResource("ShaderMaterial_3ephm")
+flip_faces = true
+size = Vector2(2, 2)
+center_offset = Vector3(0, 0, -0.8)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_s8rcw"]
+_surfaces = [{
+"aabb": AABB(-0.630641, -0.630642, -0.630642, 1.26128, 1.26128, 1.26128),
+"format": 34896670721,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"name": "Material.004",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAAAAAAAAAP////8AAAAAAAD//wAAAAD//wAAAAD///////8AAP//AAAAAAAA//8AAP//AAD/////AAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_gshif"]
+resource_name = "Sketchfab_Scene_LP_025_Material_004_0"
+_surfaces = [{
+"aabb": AABB(-0.630641, -0.630642, -0.630642, 1.26128, 1.26128, 1.26128),
+"attribute_data": PackedByteArray("vLstALy7LQCovTs/8o40Oqi9Oz/yjjQ615YSJdeWEiX21xY/XksUPvbXFj9eSxQ+vLsSJby7EiWpvTs/XUsUPqm9Oz9dSxQ+15YtANeWLQD11xY/cY80OvXXFj9xjzQ6dU84cnVPOHI9654+fnLkPj3rnj5+cuQ+WnQel1p0Hpektug+8x4XP6S26D7zHhc/WnQ4clp0OHKktug+f3LkPqS26D5/cuQ+dU8el3VPHpc9654+8h4XPz3rnj7yHhc/EiUDhhIlA4ZdSxQ+bQQGP11LFD5tBAY/LQDpqi0A6aodjzQ6IOoqPx2PNDog6io/EiXpqhIl6apcSxQ+IOoqP1xLFD4g6io/LQADhi0AA4aTjzQ6bQQGP5OPNDptBAY/UkoDhlJKA4alpZQ+bQQGP6WllD5tBAY/bCXpqmwl6ap8tBU+IOoqP3y0FT4g6io/UkrpqlJK6aqkpZQ+IOoqP6SllD4g6io/bCUDhmwlA4Z8tBU+bQQGP3y0FT5tBAY/IJdsJSCXbCWJIRc/frQVPokhFz9+tBU+BrxSSga8Uko9Bzw/pKWUPj0HPD+kpZQ+BrxsJQa8bCU9Bzw/fbQVPj0HPD99tBU+IJdSSiCXUkqJIRc/paWUPokhFz+lpZQ+93dKmfd3SpnR7+8+J0sZP9Hv7z4nSxk/3JxkdNycZHSc3Rw/5sroPpzdHD/myug+93dkdPd3ZHTR7+8+5sroPtHv7z7myug+3JxKmdycSpmc3Rw/J0sZP5zdHD8nSxk/"),
+"format": 34896670839,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": ExtResource("6_jg4xs"),
+"name": "Material.004",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAAAAVNUAAP////9U1QAAAAD//1TVAAD//wAAVNUAAP//AABU1f///////1TVAAD/////VNX/////AABU1f////8AAFTV//8AAP//VNX///////9U1f//AAAAAFTV//8AAAAA/78AAAAA////v///AAD///+/AAAAAAAA/78AAP//AAD/////AAAAAP///////wAA//8AAAAAAAD///////////+/AAAAAP///78AAP//////v///AAD///+/VFWqqlRVqqpUVaqqVFWqqqmqqqqpqqqqqaqqqqmqqqqqKqoqqiqqKqoqqiqqKqoqAAD/fwAA/38AAP9/AAD/f/7//3/+//9/////f/7//3//f/9//3//f/9//3//f/9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_s8rcw")
+
+[node name="d6" instance=ExtResource("1_loe3q")]
+script = ExtResource("1_g48gd")
+
+[node name="Collider" type="CollisionShape3D" parent="." index="0"]
+shape = SubResource("BoxShape3D_gfni6")
+metadata/_edit_lock_ = true
+
+[node name="DiceMesh" parent="." index="1"]
+visible = false
+material_override = SubResource("StandardMaterial3D_8jugr")
+
+[node name="FaceHighligth" type="MeshInstance3D" parent="." index="2"]
+transform = Transform3D(1.1, 0, 0, 0, 1.1, 0, 0, 0, 1.1, 0, 0, 0)
+cast_shadow = 0
+mesh = SubResource("QuadMesh_2exy7")
+skeleton = NodePath("../DiceMesh")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="FaceHighligth" index="0"]
+
+[node name="TrueMesh" type="MeshInstance3D" parent="." index="3"]
+transform = Transform3D(-6.86269e-08, -1.57, 0, -1.57, 6.86269e-08, 1.37254e-07, -1.37254e-07, 5.99955e-15, -1.57, 0, 0, 0)
+mesh = SubResource("ArrayMesh_gshif")
+skeleton = NodePath("")

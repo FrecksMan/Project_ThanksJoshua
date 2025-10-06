@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://ds7fs72h4g5j4"]
+
+[ext_resource type="Texture2D" uid="uid://baxam824e4qg" path="res://Textures/UI/grid_select_radial-export.png" id="1_kmmpw"]
+
+[node name="SelectDecal" type="Decal"]
+process_mode = 4
+physics_interpolation_mode = 2
+size = Vector3(6, 2, 6)
+texture_albedo = ExtResource("1_kmmpw")

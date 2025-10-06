@@ -1,0 +1,73 @@
+[gd_scene load_steps=10 format=3 uid="uid://btltkutqfbbn4"]
+
+[ext_resource type="Script" uid="uid://d1k0qrhlwbcga" path="res://Scripts/grid_red_testing.gd" id="1_w3nad"]
+[ext_resource type="PackedScene" uid="uid://bx4kfv3y3x3dj" path="res://Scenes/camera_3d.tscn" id="2_hm5xf"]
+[ext_resource type="MeshLibrary" uid="uid://cx80h3n5273ak" path="res://Data/MeshLib/testingblocks.meshlib" id="2_n2ndk"]
+[ext_resource type="Script" uid="uid://c30aof7j6r2wh" path="res://Scripts/grid_map_red.gd" id="3_gi6it"]
+[ext_resource type="Texture2D" uid="uid://baxam824e4qg" path="res://Textures/UI/grid_select_radial-export.png" id="8_pi6gt"]
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_3tl2p"]
+vertices = PackedVector3Array(-11.4181, 0, -7.81206, -13.4181, 0, -7.56206, -13.6681, 0, -5.56206, -9.66808, 0, -11.5621, -11.4181, 0, -11.5621, 6.08192, 0, -7.56206, 5.83192, 0, -11.5621, 3.83192, 0, -11.8121, 5.83192, 0, -0.0620632, 11.5819, 0, -0.312063, 11.5819, 0, -7.56206, 5.83192, 0, 6.18794, 11.5819, 0, 13.4379, 11.5819, 0, 6.43794, -13.4181, 0, 13.4379, -15.4181, 0, -5.56206, -15.4181, 0, 11.6879, -13.6681, 0, 11.6879, 3.83192, 0, -13.5621, -9.41808, 0, -13.5621)
+polygons = [PackedInt32Array(2, 1, 0), PackedInt32Array(0, 4, 3), PackedInt32Array(6, 5, 7), PackedInt32Array(7, 5, 8), PackedInt32Array(10, 9, 5), PackedInt32Array(5, 9, 8), PackedInt32Array(7, 8, 11), PackedInt32Array(13, 12, 11), PackedInt32Array(11, 12, 14), PackedInt32Array(2, 17, 15), PackedInt32Array(15, 17, 16), PackedInt32Array(18, 7, 19), PackedInt32Array(19, 7, 3), PackedInt32Array(0, 7, 2), PackedInt32Array(2, 7, 11), PackedInt32Array(2, 11, 17), PackedInt32Array(17, 11, 14), PackedInt32Array(0, 3, 7)]
+agent_max_slope = 90.0
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_lmrw8"]
+sky_top_color = Color(0.219857, 0.407719, 0.877021, 1)
+sky_horizon_color = Color(0.595445, 0.642982, 0.783279, 1)
+ground_bottom_color = Color(0.161924, 0.164209, 0.256095, 1)
+ground_horizon_color = Color(0.595445, 0.642982, 0.783279, 1)
+
+[sub_resource type="Sky" id="Sky_3tl2p"]
+sky_material = SubResource("ProceduralSkyMaterial_lmrw8")
+
+[sub_resource type="Environment" id="Environment_b2oyj"]
+background_mode = 2
+sky = SubResource("Sky_3tl2p")
+tonemap_mode = 1
+glow_enabled = true
+
+[node name="GridRedTesting" type="Node3D"]
+script = ExtResource("1_w3nad")
+
+[node name="SelectDecal" type="Decal" parent="."]
+unique_name_in_owner = true
+process_mode = 4
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0322912, 0.121755, -0.294387)
+size = Vector3(6, 2, 6)
+texture_albedo = ExtResource("8_pi6gt")
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
+navigation_mesh = SubResource("NavigationMesh_3tl2p")
+
+[node name="HellMap" type="GridMap" parent="NavigationRegion3D"]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0819173, 0, -0.0620632)
+mesh_library = ExtResource("2_n2ndk")
+cell_size = Vector3(2, 1, 2)
+bake_navigation = true
+data = {
+"cells": PackedInt32Array(-65536, 65534, 1, -65536, 65535, 1, -1, 65535, 1, -1, 65534, 1, -1, 65533, 1, -65536, 65533, 1, -65536, 0, 1, -1, 0, 1, -2, 65535, 1, -2, 65534, 1, -2, 0, 1, -65535, 65535, 1, -65535, 65534, 1, -65535, 65533, 1, -65535, 0, 1, -2, 65533, 1, -65535, 1, 1, -65536, 1, 1, -1, 1, 1, -2, 1, 1, -65534, 65533, 1, -65534, 65534, 1, -65534, 65535, 1, -3, 65534, 1, -3, 65535, 1, -3, 65533, 1, -65536, 2, 1, -1, 2, 1, -2, 2, 1, -2, 3, 1, -65533, 65535, 1, -65533, 65534, 1, -65533, 65533, 1, -65532, 65533, 1, -4, 65535, 1, -65535, 65532, 1, -65536, 65532, 1, -65534, 65532, 1, -65533, 65532, 1, -1, 65532, 1, -2, 65532, 1, -3, 65532, 1, -65532, 65532, 1, -2, 65531, 1, -7, 6, 1, -7, 5, 1, -7, 4, 1, -7, 3, 1, -7, 2, 1, -65536, 6, 1, -65535, 6, 1, -65535, 5, 1, -65535, 4, 1, -65535, 3, 1, -65534, 3, 1, -65535, 2, 1, -65536, 3, 1, -65536, 4, 1, -1, 4, 1, -1, 5, 1, -2, 5, 1, -2, 6, 1, -65536, 5, 1, -1, 6, 1, -2, 4, 1, -1, 3, 1, -65531, 65532, 1, -65532, 65534, 1, -65532, 65535, 1, -65533, 5, 1, -65534, 5, 1, -65534, 6, 1, -65533, 6, 1, -65532, 5, 1, -65532, 4, 1, -65532, 6, 1, -65534, 4, 1, -65531, 65533, 1, -65531, 65534, 1, -65531, 65535, 1, -65531, 6, 1, -65531, 5, 1, -65531, 4, 1, -65533, 4, 1, -2, 65530, 1, -3, 65530, 1, -3, 65531, 1, -4, 65532, 1, -4, 65533, 1, -4, 65534, 1, -4, 65531, 1, -4, 65530, 1, -5, 65530, 1, -5, 65531, 1, -5, 65532, 1, -5, 65533, 1, -5, 65534, 1, -6, 65534, 1, -6, 65535, 1, -7, 0, 1, -7, 1, 1, -8, 1, 1, -7, 65535, 1, -5, 65535, 1, -7, 65534, 1, -7, 65533, 1, -7, 65532, 1, -6, 65532, 1, -6, 65531, 1, -6, 65533, 1, -6, 65530, 1, -5, 65529, 1, -4, 65529, 1, -3, 65529, 1, -2, 65529, 1, -1, 65529, 1, -1, 65530, 1, -65536, 65530, 1, -1, 65531, 1, -65536, 65531, 1, -65536, 65529, 1, -65535, 65530, 1, -65535, 65531, 1, -65534, 65531, 1, -65534, 65530, 1, -65535, 65529, 1, -65531, 3, 1, -65532, 3, 1, -65533, 3, 1, -65534, 2, 1, -65534, 1, 1, -65534, 0, 1, -8, 65533, 1, -8, 65534, 1, -8, 65535, 1, -8, 0, 1, -8, 2, 1, -8, 3, 1, -8, 4, 1, -8, 5, 1, -6, 6, 1, -6, 5, 1, -6, 4, 1, -6, 3, 1, -6, 2, 1, -6, 1, 1, -6, 0, 1, -5, 6, 1, -4, 6, 1, -3, 6, 1, -5, 5, 4, -5, 4, 4, -5, 3, 4, -5, 2, 4, -5, 1, 4, -5, 0, 4, -4, 0, 4, -3, 0, 4, -3, 1, 4, -3, 2, 4, -4, 2, 4, -4, 1, 4, -4, 3, 4, -4, 4, 4, -3, 3, 4, -3, 4, 4, -3, 5, 4, -4, 5, 4)
+}
+script = ExtResource("3_gi6it")
+metadata/_editor_floor_ = Vector3(0, -1, 0)
+
+[node name="Entities" type="Node3D" parent="."]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_b2oyj")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.866023, -0.433016, 0.250001, 0, 0.499998, 0.866027, -0.500003, 0.749999, -0.43301, 0, 0, 0)
+shadow_enabled = true
+shadow_bias = 0.05
+directional_shadow_split_1 = 0.858
+directional_shadow_split_2 = 1.0
+directional_shadow_split_3 = 1.0
+directional_shadow_fade_start = 1.0
+directional_shadow_max_distance = 260.0
+directional_shadow_pancake_size = 5.3
+
+[node name="Camera3D" parent="." instance=ExtResource("2_hm5xf")]
+unique_name_in_owner = true
+transform = Transform3D(0.707107, -0.45452, 0.541675, 0, 0.766045, 0.642788, -0.707107, -0.45452, 0.541675, 134, 160, 137)

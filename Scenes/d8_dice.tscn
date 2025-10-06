@@ -1,0 +1,88 @@
+[gd_scene load_steps=8 format=4 uid="uid://bsgpfmk2s6scm"]
+
+[ext_resource type="Script" uid="uid://b1dv62ramjw01" path="res://Scripts/d8_dice.gd" id="1_jo65f"]
+[ext_resource type="Material" uid="uid://dnehix71d56pk" path="res://Data/Materials/green_dice.tres" id="2_0d21d"]
+[ext_resource type="Material" uid="uid://df72api08qe5j" path="res://addons/dice_roller/dice/highlight_material.tres" id="3_kqnx7"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_0xqq7"]
+_surfaces = [{
+"aabb": AABB(-0.637704, -0.900162, -0.637703, 1.27541, 1.80032, 1.27541),
+"format": 34896670721,
+"index_count": 24,
+"index_data": PackedByteArray("AAABAAIAAwACAAEAAAACAAQAAwAEAAIAAAAFAAEAAwABAAUAAAAEAAUAAwAFAAQA"),
+"name": "Material.004",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 6,
+"vertex_data": PackedByteArray("////f4T/AAD/f////38AAIT//38AAAAAAAD/f3oAAAD/fwAA/38AAHoA/3///wAA")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ps0tv"]
+resource_name = "Sketchfab_Scene_LP_026_Material_004_0"
+_surfaces = [{
+"aabb": AABB(-0.637704, -0.900162, -0.637703, 1.27541, 1.80032, 1.27541),
+"attribute_data": PackedByteArray("e3VqJXt1aiX+9uo+9qoVPv726j72qhU+u5XLEruVyxLWuxU/iF+WPda7FT+IX5Y9e3UtAHt1LQD+9uo+Mo40Ov726j4yjjQ6PndcSz53XEu4fe4+zLmWPrh97j7MuZY+PneacD53mnC5fe4+/jThPrl97j7+NOE+fpf7XX6X+10zfxc/Zfe7PjN/Fz9l97s+lXWacJV1mnABLOs+CjXhPgEs6z4KNeE+lXVcS5V1XEsBLOs+1bmWPgEs6z7VuZY+VVX7XVVV+11Sq6o+b/e7PlKrqj5v97s+LQCphS0AqYWPkjQ6JKoFP4+SNDokqgU/bSAKc20gCnPvtQE+rhbmPu+1AT6uFuY+LQBsYC0AbGBgkjQ6FNnAPmCSNDoU2cA+n1NjOJ9TYzhaP6c+UI9hPlo/pz5Qj2E+33MCS99zAksJwOc+QwWWPgnA5z5DBZY+33PEJd9zxCUKwOc+HRQXPgrA5z4dFBc+iFQeaYhUHmk4Eqk+Gj7SPjgSqT4aPtI+SDR/Vkg0f1YUI1E+fQCtPhQjUT59AK0+SDS9e0g0vXsTI1E+sHv3PhMjUT6we/c+mHVjOJh1YzhiMes+Vo9hPmIx6z5Wj2E+2JUCS9iVAksJ2RU/QAWWPgnZFT9ABZY+2JXEJdiVxCUJ2RU/HBQXPgnZFT8cFBc+n1PLEp9TyxJYP6c+j1+WPVg/pz6PX5Y933NqJd9zaiUIwOc++6oVPgjA5z77qhU+33MtAN9zLQAIwOc+CZE0OgjA5z4JkTQ6"),
+"format": 34896670839,
+"index_count": 24,
+"index_data": PackedByteArray("AAABAAIAAwAEAAUABgAHAAgACQAKAAsADAANAA4ADwAQABEAEgATABQAFQAWABcA"),
+"material": ExtResource("2_0d21d"),
+"name": "Material.004",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("////f4T/EeX/f////38R5YT//38AABHl////f4T/w8N6AP9////Dw/9/////f8PD////f4T/t6D/fwAA/3+3oHoA/3///7eg////f4T/JcCE//9/AAAlwP9/AAD/fyXAAAD/f3oAx+eE//9/AADH5/9/////f8fnAAD/f3oAYP3/f////39g/XoA/3///2D9AAD/f3oABMB6AP9///8EwP9/AAD/fwTAAAD/f3oAx+f/fwAA/3/H54T//38AAMfn2DJaGtgyWhrYMloaDufLGA7nyxgO58sYgEOYb4BDmG+AQ5hvsE93NLBPdzSwT3c0rt5Wma7eVpmu3laZ/uI8Lf7iPC3+4jwtg0uWz4NLls+DS5bPVxlPoVcZT6FXGU+h")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_0xqq7")
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_7flgx"]
+points = PackedVector3Array(-0.0483438, 0.831742, 0.0321219, -0.616306, -0.0269205, -0.616306, -0.579151, -0.0795671, -0.579151, 0.616639, 0.0264759, -0.606039, 0.61662, -0.0264751, 0.61662, -0.608261, -0.0265721, 0.618861, -0.021853, -0.869235, -0.021853, 0.0318893, 0.855042, -0.0214096, 0.0318834, -0.854852, 0.0320037, -0.616306, 0.0269205, -0.616306, 0.61662, 0.0264751, 0.61662, 0.616639, -0.0264759, -0.606039, -0.608261, 0.0265721, 0.618861, 0.0318834, 0.854852, 0.0320037, -0.021853, 0.869235, -0.021853, 0.565069, 0.079835, -0.581119, 0.565069, -0.079835, -0.581119, -0.579178, -0.0795708, 0.563217, -0.579178, 0.0795708, 0.563217, 0.0318893, -0.855042, -0.0214096, 0.562513, -0.106071, 0.535985, 0.562513, 0.106071, 0.535985, -0.0214079, -0.854989, 0.0320079, -0.0214079, 0.854989, 0.0320079, -0.0483438, -0.831742, 0.0321219, 0.0320061, -0.831899, -0.0483539, 0.0320061, 0.831899, -0.0483539)
+
+[sub_resource type="PrismMesh" id="PrismMesh_kd27k"]
+size = Vector3(2.3, 2.05, 0.3)
+
+[node name="d8" type="RigidBody3D"]
+script = ExtResource("1_jo65f")
+
+[node name="DiceMesh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1.55, 0, 0, 0, 1.55, 0, 0, 0, 1.55, 0, 0, 0)
+mesh = SubResource("ArrayMesh_ps0tv")
+skeleton = NodePath("")
+
+[node name="Collider" type="CollisionShape3D" parent="."]
+transform = Transform3D(1.57, 0, 0, 0, 1.57, 0, 0, 0, 1.57, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_7flgx")
+
+[node name="FaceHighligth" type="Node3D" parent="."]
+visible = false
+
+[node name="Mesh" type="MeshInstance3D" parent="FaceHighligth"]
+transform = Transform3D(0.0147969, 0.019878, -0.999693, -0.000294191, 0.999802, 0.0198758, 0.99989, 0, 0.0147998, 0.223123, 0.274503, -0.111834)
+material_override = ExtResource("3_kqnx7")
+mesh = SubResource("PrismMesh_kd27k")
+skeleton = NodePath("../..")
+
+[node name="Five" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.842471, -0.538741, 0, 0.538741, 0.842471, 0.0386096, 0.584775, -0.631665)
+
+[node name="One" type="Marker3D" parent="."]
+transform = Transform3D(-0.889988, 0.455849, -0.0111151, 0.349754, 0.666805, -0.658061, -0.292565, -0.589555, -0.752883, 0.0453556, 0.585158, 0.621218)
+
+[node name="Four" type="Marker3D" parent="."]
+transform = Transform3D(-0.887831, 0.460068, -0.00969928, 0.380916, 0.746586, 0.545449, 0.258185, 0.480572, -0.838088, 0.0785226, -0.607903, 0.610801)
+
+[node name="Seven" type="Marker3D" parent="."]
+transform = Transform3D(-0.279249, 0.44197, -0.852457, 0.396646, -0.755398, -0.521582, -0.874467, -0.483776, 0.0356386, 0.61693, 0.575904, -0.0117765)
+
+[node name="Six" type="Marker3D" parent="."]
+transform = Transform3D(-0.352474, -0.49136, -0.796448, -0.200012, -0.791848, 0.577038, -0.914198, 0.36269, 0.180827, 0.698162, -0.478642, -0.0348614)
+
+[node name="Three" type="Marker3D" parent="."]
+transform = Transform3D(-0.385697, 0.522986, 0.760081, -0.342661, 0.6837, -0.644311, -0.856633, -0.50896, -0.0844943, -0.648734, 0.526866, 0.00551367)
+
+[node name="Two" type="Marker3D" parent="."]
+transform = Transform3D(-0.510764, -0.0733481, 0.856587, 0.838016, 0.179994, 0.515103, -0.191963, 0.980929, -0.0304674, -0.645452, -0.533102, -0.00788159)
+
+[node name="Eight" type="Marker3D" parent="."]
+transform = Transform3D(-0.478711, -0.877963, -0.00420309, 0.763854, -0.418843, 0.491017, -0.432855, 0.231845, 0.87114, 0.00498995, -0.572508, -0.631353)

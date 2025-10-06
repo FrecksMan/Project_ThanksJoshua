@@ -1,0 +1,33 @@
+Never Cook Again.
+
+
+I refactored the file system you FREAK!!!!!!! Here's how it works. 
+
+// Know that if you ignore this hellfire will rain down on you, taking the form of misfortunes that will //
+// forever plague your life until your sorry passing                                                     //
+
+Audio                      : Audio
+	Music                  : Music
+	Sounds                 : SFX, UI or otherwise
+Data                       : Misc. Data, stuff that is important but doesn't really fit wnywhere else
+	Fonts                  : Text Fonts
+	Materials              : Other Misc. materials (I think blank.tres is a theme??? idk I put it here)
+	Shaders                : Shaders. (.gdshader files typically)
+		Shader Materials   : Materials for shader's specificall
+	Themes                 : UI Themes (.tres)
+PlayerSaves                : Players Saves CURRENTLY NOT IMPLEMENTED (see below)
+Scenes                     : Scenes (.tscn)
+Scripts                    : Scripts (.gd)
+Textures                   : 2D images
+	BGs                    : BGs
+	Sprites                : Entity Sprites
+	UI                     : Textures in the UI
+
+
+I didn't fuck with anything that looked even a LITTLE suspicious. IDK how you did the save file stuff bc you
+are allergic to commenting code and reaping the benefits so you will only reap what you sow. Saves have remained unchanged for now.
+PLEASE redirect the .json to PlayerSaves folder
+
+The issue is most likely that a player_save.json exists in the godot project's export package which is being used instead of the actual
+.json that you want to be able to import. Remove the .json from the project, and just reference it in the code so it's created. also makes it
+easier to have multiple saves later on IMO.

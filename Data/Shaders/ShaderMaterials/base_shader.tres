@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://b1oo40fseyccf"]
+
+[ext_resource type="Shader" uid="uid://y3yb3tb3ajax" path="res://Data/Shaders/testing_shader.gdshader" id="1_hvnui"]
+
+[resource]
+shader = ExtResource("1_hvnui")
+shader_parameter/shake = 0.002
+shader_parameter/noiseQuality = 250.0
+shader_parameter/noiseIntensity = 0.0005
+shader_parameter/offsetIntensity = 0.009
+shader_parameter/colorOffsetIntensity = 0.13

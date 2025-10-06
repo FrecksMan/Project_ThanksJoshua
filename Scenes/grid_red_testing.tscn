@@ -1,0 +1,84 @@
+[gd_scene load_steps=11 format=3 uid="uid://bpj8vw0yuhjmb"]
+
+[ext_resource type="Script" uid="uid://d1k0qrhlwbcga" path="res://Scripts/grid_red_testing.gd" id="1_w3nad"]
+[ext_resource type="PackedScene" uid="uid://bx4kfv3y3x3dj" path="res://Scenes/camera_3d.tscn" id="2_hm5xf"]
+[ext_resource type="MeshLibrary" uid="uid://cx80h3n5273ak" path="res://Data/MeshLib/testingblocks.meshlib" id="2_n2ndk"]
+[ext_resource type="Script" uid="uid://c30aof7j6r2wh" path="res://Scripts/grid_map_red.gd" id="3_gi6it"]
+[ext_resource type="Texture2D" uid="uid://baxam824e4qg" path="res://Textures/UI/grid_select_radial-export.png" id="8_pi6gt"]
+[ext_resource type="MeshLibrary" uid="uid://c2dsrudij4kbg" path="res://Data/MeshLib/grid_tileset_test.meshlib" id="10_os4j1"]
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_3tl2p"]
+vertices = PackedVector3Array(-13.4181, 2, -4.31206, -12.1681, 2, -4.31206, -11.9181, 2, -6.31206, -10.1681, 2, -10.0621, -8.16808, 2, -10.3121, -8.16808, 2, -13.5621, -13.4181, 2, -13.5621, -10.1681, 2, -6.31206, -7.66808, 1, -9.31206, -9.16808, 1, -9.31206, -9.16808, 1, -7.31206, -6.41808, 1, -7.06206, -6.16808, 1, -8.31206, -7.16808, 1, -9.81206, -3.91808, 1, -10.3121, -2.16808, 1, -13.5621, -7.16808, 1, -13.5621, -2.16808, 1, -10.3121, -4.16808, 1, -8.31206, -1.66808, 0, -9.31206, -3.16808, 0, -9.31206, -3.16808, 0, -7.81206, -7.66808, 0, 0.687937, -9.16808, 0, 0.687937, -9.16808, 0, 2.18794, -9.66808, 0, 2.68794, -11.1681, 0, 2.68794, -11.1681, 0, 4.18794, -5.41808, 0, -1.56206, -7.16808, 0, -1.31206, -7.16808, 0, 0.187937, -3.66808, 0, -7.31206, -5.41808, 0, -7.31206, -1.16808, 0, -9.81206, -13.4181, 0, 15.4379, 11.5819, 0, 15.4379, 11.5819, 0, -13.5621, -11.6681, 0, 4.68794, -13.4181, 0, 4.68794, -1.16808, 0, -13.5621, -9.66808, 1, -5.31206, -11.1681, 1, -5.31206, -11.1681, 1, -3.81206, -7.91808, 1, -2.31206, -13.4181, 1, 3.68794, -12.1681, 1, 3.68794, -11.9181, 1, 1.68794, -13.4181, 1, -3.31206, -10.1681, 1, 1.68794, -9.91808, 1, -0.312063, -11.6681, 1, -3.31206, -8.16808, 1, -0.312063, -9.16808, 1, -5.81206, -6.41808, 1, -2.31206)
+polygons = [PackedInt32Array(2, 1, 0), PackedInt32Array(4, 3, 5), PackedInt32Array(5, 3, 6), PackedInt32Array(3, 7, 2), PackedInt32Array(2, 0, 3), PackedInt32Array(3, 0, 6), PackedInt32Array(12, 11, 8), PackedInt32Array(8, 11, 9), PackedInt32Array(9, 11, 10), PackedInt32Array(12, 13, 14), PackedInt32Array(14, 13, 16), PackedInt32Array(14, 16, 15), PackedInt32Array(15, 17, 14), PackedInt32Array(12, 8, 13), PackedInt32Array(14, 18, 12), PackedInt32Array(21, 20, 19), PackedInt32Array(24, 23, 22), PackedInt32Array(27, 26, 25), PackedInt32Array(30, 29, 28), PackedInt32Array(28, 32, 31), PackedInt32Array(28, 31, 21), PackedInt32Array(28, 21, 19), PackedInt32Array(19, 33, 28), PackedInt32Array(28, 33, 36), PackedInt32Array(28, 36, 35), PackedInt32Array(28, 35, 34), PackedInt32Array(34, 38, 37), PackedInt32Array(34, 37, 27), PackedInt32Array(33, 39, 36), PackedInt32Array(25, 34, 27), PackedInt32Array(24, 34, 25), PackedInt32Array(34, 24, 22), PackedInt32Array(34, 22, 30), PackedInt32Array(34, 30, 28), PackedInt32Array(41, 40, 42), PackedInt32Array(42, 40, 43), PackedInt32Array(45, 44, 46), PackedInt32Array(46, 44, 47), PackedInt32Array(48, 46, 49), PackedInt32Array(49, 46, 50), PackedInt32Array(50, 46, 47), PackedInt32Array(51, 49, 43), PackedInt32Array(43, 49, 42), PackedInt32Array(42, 49, 50), PackedInt32Array(52, 10, 11), PackedInt32Array(52, 11, 40), PackedInt32Array(40, 11, 43), PackedInt32Array(43, 11, 53)]
+agent_max_slope = 90.0
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_hm5xf"]
+sky_top_color = Color(0.219857, 0.407719, 0.877021, 1)
+sky_horizon_color = Color(0.595445, 0.642982, 0.783279, 1)
+ground_bottom_color = Color(0.161924, 0.164209, 0.256095, 1)
+ground_horizon_color = Color(0.595445, 0.642982, 0.783279, 1)
+
+[sub_resource type="Sky" id="Sky_hm5xf"]
+sky_material = SubResource("ProceduralSkyMaterial_hm5xf")
+
+[sub_resource type="Environment" id="Environment_7s124"]
+background_mode = 2
+sky = SubResource("Sky_hm5xf")
+tonemap_mode = 1
+glow_enabled = true
+
+[node name="GridRedTesting" type="Node3D"]
+script = ExtResource("1_w3nad")
+
+[node name="Camera3D" parent="." instance=ExtResource("2_hm5xf")]
+unique_name_in_owner = true
+transform = Transform3D(0.707107, -0.482246, 0.517145, 0, 0.731354, 0.681998, -0.707107, -0.482246, 0.517145, 120, 160, 120)
+
+[node name="SelectDecal" type="Decal" parent="."]
+unique_name_in_owner = true
+process_mode = 4
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0322912, 0.121755, -0.294387)
+size = Vector3(6, 2, 6)
+texture_albedo = ExtResource("8_pi6gt")
+
+[node name="GridMap" type="GridMap" parent="."]
+mesh_library = ExtResource("10_os4j1")
+data = {
+"cells": PackedInt32Array(-65534, 65530, 10, -65533, 65530, 10, -65532, 65530, 10, -65534, 65529, 9, -65533, 65529, 9, -65532, 65529, 9)
+}
+metadata/_editor_floor_ = Vector3(0, -1, 0)
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
+navigation_mesh = SubResource("NavigationMesh_3tl2p")
+
+[node name="HellMap" type="GridMap" parent="NavigationRegion3D"]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0819173, 0, -0.0620632)
+mesh_library = ExtResource("2_n2ndk")
+cell_size = Vector3(2, 1, 2)
+bake_navigation = true
+data = {
+"cells": PackedInt32Array(-65536, 65534, 1, -65536, 65535, 1, -1, 65535, 1, -1, 65534, 1, -1, 65533, 1, -65536, 65533, 1, -65536, 0, 1, -1, 0, 1, -2, 65535, 1, -2, 65534, 1, -2, 0, 1, -65535, 65535, 1, -65535, 65534, 1, -65535, 65533, 1, -65535, 0, 1, -2, 65533, 1, -65535, 1, 1, -65536, 1, 1, -1, 1, 1, -2, 1, 1, -65534, 65533, 1, -65534, 65534, 1, -65534, 65535, 1, -65534, 0, 1, -65534, 1, 1, -3, 65534, 1, -3, 65535, 1, -3, 0, 1, -3, 1, 1, -3, 65533, 1, -65536, 2, 1, -1, 2, 1, -2, 2, 1, -3, 2, 1, -2, 3, 1, -3, 3, 1, -65533, 65535, 1, -65533, 65534, 1, -65533, 65533, 1, -3, 4, 1, -65532, 65533, 1, -4, 65535, 1, -65535, 65532, 1, -65536, 65532, 1, -65534, 65532, 1, -65533, 65532, 1, -1, 65532, 1, -2, 65532, 1, -3, 65532, 1, -4, 0, 1, -4, 1, 1, -65532, 65532, 1, -65532, 65531, 1, -65536, 65531, 1, -65535, 65531, 1, -65534, 65531, 1, -65533, 65531, 1, -1, 65531, 1, -2, 65531, 1, -5, 0, 1, -5, 1, 1, -4, 2, 1, -4, 3, 1, -5, 3, 1, -5, 2, 1, -5, 4, 1, -4, 4, 1, -4, 5, 1, -5, 5, 1, -65532, 65530, 1, -65533, 65530, 1, -65534, 65530, 1, -65535, 65530, 1, -65536, 65530, 1, -1, 65530, 1, -6, 1, 1, -6, 2, 1, -6, 3, 1, -6, 4, 1, -6, 5, 1, -65531, 65529, 1, -65532, 65529, 1, -7, 7, 1, -7, 6, 1, -7, 5, 1, -7, 4, 1, -7, 3, 1, -7, 2, 1, -65533, 65529, 1, -65534, 65529, 1, -65535, 65529, 1, -65536, 65529, 1, -1, 65529, 1, -6, 6, 1, -6, 7, 1, -5, 7, 1, -5, 6, 1, -4, 7, 1, -3, 7, 1, -2, 7, 1, -1, 7, 1, -65536, 7, 1, -65536, 6, 1, -65535, 6, 1, -65535, 5, 1, -65535, 4, 1, -65535, 3, 1, -65534, 3, 1, -65534, 2, 1, -65535, 2, 1, -65536, 3, 1, -65536, 4, 1, -1, 4, 1, -1, 5, 1, -2, 5, 1, -3, 5, 1, -4, 6, 1, -3, 6, 1, -2, 6, 1, -65536, 5, 1, -1, 6, 1, -2, 4, 1, -1, 3, 1, -65531, 65530, 1, -65531, 65531, 1, -65531, 65532, 1, -65532, 65534, 1, -65532, 65535, 1, -65532, 0, 1, -65532, 1, 1, -65533, 1, 1, -65533, 2, 1, -65533, 3, 1, -65533, 4, 1, -65533, 5, 1, -65534, 5, 1, -65534, 6, 1, -65534, 7, 1, -65535, 7, 1, -65533, 7, 1, -65533, 6, 1, -65532, 5, 1, -65532, 4, 1, -65532, 3, 1, -65532, 2, 1, -65532, 6, 1, -65532, 7, 1, -65534, 4, 1, -65533, 0, 1, -65531, 65533, 1, -65531, 65534, 1, -65531, 65535, 1, -65531, 0, 1, -65531, 6, 1, -65531, 7, 1, 65534, 65529, 1, 65534, 65530, 1, 65533, 65530, 1, 65533, 65531, 1, 65532, 65531, 1, 65532, 65532, 1, 65532, 65533, 1, 65532, 65534, 1, 65531, 65534, 1, 65531, 65535, 1, 65530, 65535, 1, 65530, 0, 1, 65529, 0, 1, 65529, 1, 1, 65529, 65535, 1, 65529, 65534, 1, 65530, 65534, 1, 65530, 65533, 1, 65531, 65533, 1, 65531, 65532, 1, 65532, 65530, 1, 65533, 65529, 1, 65532, 65529, 1, 65531, 65531, 1, 131067, 65529, 1, 131067, 65530, 1, 131066, 65530, 1, 131066, 65529, 1, 131066, 65531, 1, 131066, 65532, 1, 131065, 65532, 1, 131065, 65533, 1, 131065, 65531, 1, 131065, 65530, 1, 131065, 65529, 1, -65531, 1, 1, -65531, 5, 1, -65531, 4, 1, -65531, 3, 1, -65531, 2, 1)
+}
+script = ExtResource("3_gi6it")
+metadata/_editor_floor_ = Vector3(0, -1, 0)
+
+[node name="Entities" type="Node3D" parent="."]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_7s124")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.866023, -0.433016, 0.250001, 0, 0.499998, 0.866027, -0.500003, 0.749999, -0.43301, 0, 0, 0)
+light_color = Color(1, 0.830486, 0.723473, 1)
+shadow_enabled = true
+shadow_bias = 0.05
+directional_shadow_split_1 = 0.858
+directional_shadow_split_2 = 1.0
+directional_shadow_split_3 = 1.0
+directional_shadow_fade_start = 1.0
+directional_shadow_max_distance = 260.0
+directional_shadow_pancake_size = 5.3
+
+[connection signal="focus_switch" from="NavigationRegion3D/HellMap" to="." method="_on_focus_switch"]

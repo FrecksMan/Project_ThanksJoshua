@@ -1,0 +1,52 @@
+[gd_scene load_steps=11 format=3 uid="uid://b05cnm5dy524m"]
+
+[ext_resource type="Texture2D" uid="uid://ul5qju8q0362" path="res://Textures/UI/next_up.png" id="1_5s8oo"]
+[ext_resource type="Texture2D" uid="uid://x358g8qwq4ml" path="res://Textures/UI/next_up_pressed.png" id="2_6ajsi"]
+[ext_resource type="Texture2D" uid="uid://ceg3w66fhnhcc" path="res://Textures/UI/next_down.png" id="3_4bpeg"]
+[ext_resource type="Texture2D" uid="uid://c8r32fwla2656" path="res://Textures/UI/next_down_pressed.png" id="4_u2euc"]
+[ext_resource type="Texture2D" uid="uid://otmo653e3pby" path="res://Textures/UI/min.png" id="5_eb46j"]
+[ext_resource type="Texture2D" uid="uid://h387cr1pq35t" path="res://Textures/UI/min_press.png" id="6_lw425"]
+[ext_resource type="Texture2D" uid="uid://bh0v83yt3f47a" path="res://Textures/UI/del.png" id="7_oldna"]
+[ext_resource type="Texture2D" uid="uid://ioa4n081dvdl" path="res://Textures/UI/del_press.png" id="8_owqer"]
+[ext_resource type="AudioStream" uid="uid://buve4gtbcxk8v" path="res://Audio/Sounds/8-bit-minus.mp3" id="9_sb18g"]
+[ext_resource type="AudioStream" uid="uid://du478ys4phmm" path="res://Audio/Sounds/8-bit-del-2.mp3" id="11_xv5vw"]
+
+[node name="ButtonContainer" type="HBoxContainer"]
+theme_override_constants/separation = 5
+alignment = 2
+
+[node name="Up" type="TextureButton" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+texture_normal = ExtResource("1_5s8oo")
+texture_pressed = ExtResource("1_5s8oo")
+texture_hover = ExtResource("2_6ajsi")
+
+[node name="Down" type="TextureButton" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+texture_normal = ExtResource("3_4bpeg")
+texture_pressed = ExtResource("3_4bpeg")
+texture_hover = ExtResource("4_u2euc")
+
+[node name="Minimize" type="TextureButton" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+texture_normal = ExtResource("5_eb46j")
+texture_pressed = ExtResource("6_lw425")
+texture_hover = ExtResource("6_lw425")
+
+[node name="Delete" type="TextureButton" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+texture_normal = ExtResource("7_oldna")
+texture_pressed = ExtResource("8_owqer")
+texture_hover = ExtResource("8_owqer")
+
+[node name="DelNoise" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("11_xv5vw")
+
+[node name="MinusNoise" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("9_sb18g")
+volume_db = -20.0
+pitch_scale = 0.6

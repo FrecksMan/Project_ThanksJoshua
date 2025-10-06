@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" load_steps=4 format=3 uid="uid://cbgtmqpv67ubg"]
+
+[ext_resource type="Texture2D" uid="uid://cvl0h2i1qdiny" path="res://Data/GLB/rpg_dice_set_12.png" id="1_j12bj"]
+[ext_resource type="Texture2D" uid="uid://dtpx5q7xxmctf" path="res://Data/GLB/rpg_dice_set_13.png" id="2_8hgpr"]
+[ext_resource type="Texture2D" uid="uid://cqtjeq06ciwnm" path="res://Data/GLB/rpg_dice_set_14.png" id="3_l4m2y"]
+
+[resource]
+resource_name = "Material.009"
+cull_mode = 2
+albedo_texture = ExtResource("1_j12bj")
+metallic_texture = ExtResource("2_8hgpr")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_8hgpr")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_l4m2y")

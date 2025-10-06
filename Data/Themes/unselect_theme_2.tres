@@ -1,0 +1,6 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://6bkgt0lyiwo1"]
+
+[ext_resource type="FontFile" uid="uid://7twq7aom8qe0" path="res://Data/Fonts/HomeVideo-BLG6G.ttf" id="1_i4wqk"]
+
+[resource]
+default_font = ExtResource("1_i4wqk")
